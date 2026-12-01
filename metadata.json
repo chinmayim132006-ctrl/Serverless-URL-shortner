@@ -1,0 +1,8 @@
+{
+  "name": "Remix SnapLink — Serverless URL Shortener final",
+  "description": "A macOS-inspired serverless URL shortener with custom aliases, TTL expiration, password protection, QR code generation, and device click analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
